@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-21T09:31:10.301Z",
+  "generatedAt": "2026-11-30T13:32:54.101Z",
   "items": [
+    {
+      "id": "miaou-session-01-samedi-le-laboratoire-ouvre-ses-portes",
+      "slug": "miaou-session-01-samedi-le-laboratoire-ouvre-ses-portes",
+      "title": "MIAOU SESSION #01 : samedi, le laboratoire ouvre ses portes",
+      "publishedOn": "2026-11-30",
+      "publishedAt": "2026-11-30T12:01:00.000Z",
+      "order": 1,
+      "sortKey": "2026-11-30-001",
+      "dateLabel": "30 novembre 2026",
+      "lead": "Plus que quelques jours avant la première MIAOU SESSION. Rendez-vous samedi 5 décembre au Bidule, à Lille, pour une soirée d’expérimentations électroniques qui ne ressemblera pas tout à fait à un concert.",
+      "leadHtml": "Plus que quelques jours avant la première MIAOU SESSION. Rendez-vous samedi 5 décembre au Bidule, à Lille, pour une soirée d’expérimentations électroniques qui ne ressemblera pas tout à fait à un concert.",
+      "leadHtmlForFeed": "Plus que quelques jours avant la première MIAOU SESSION. Rendez-vous samedi 5 décembre au Bidule, à Lille, pour une soirée d’expérimentations électroniques qui ne ressemblera pas tout à fait à un concert.",
+      "body": "Ici, pas de scène au sens habituel. Obsolete Lifeform, Gauffre, Mac Hertz, Knobber et Sircumflex seront tous installés en même temps, machines branchées, au sein d’un même dispositif. Chacun jouera à son tour, mais sans ordre de passage défini à l’avance : quand un artiste a terminé, celui qui en a envie prend la place. La soirée se construit ainsi au fil des envies.\n\nLe Chat Noir assure la retransmission en direct et l’animation de la soirée, pour vous présenter les artistes et leurs machines au fil des expériences.\n\nLe Bidule, 19 rue Henri Kolb, 59000 Lille. Accueil dès 19 h 30, premières observations à 20 h, fin de la transmission vers 22 h. Participation à prix libre.\n\nVous ne pouvez pas venir ? Branchez-vous sur Le Chat Noir : la soirée sera diffusée en direct. Pour l’occasion, la grille habituelle laisse la place à une programmation pensée pour la soirée. Entre deux sessions en direct, l’antenne enchaîne des morceaux courts, pour rendre l’antenne au Bidule dès qu’une nouvelle expérience commence. Les émissions habituelles du samedi soir reprendront dès la semaine suivante.",
+      "bodyHtml": "Ici, pas de scène au sens habituel. Obsolete Lifeform, Gauffre, Mac Hertz, Knobber et Sircumflex seront tous installés en même temps, machines branchées, au sein d’un même dispositif. Chacun jouera à son tour, mais sans ordre de passage défini à l’avance : quand un artiste a terminé, celui qui en a envie prend la place. La soirée se construit ainsi au fil des envies.<br /><br />Le Chat Noir assure la retransmission en direct et l’animation de la soirée, pour vous présenter les artistes et leurs machines au fil des expériences.<br /><br />Le Bidule, 19 rue Henri Kolb, 59000 Lille. Accueil dès 19 h 30, premières observations à 20 h, fin de la transmission vers 22 h. Participation à prix libre.<br /><br />Vous ne pouvez pas venir ? Branchez-vous sur Le Chat Noir : la soirée sera diffusée en direct. Pour l’occasion, la grille habituelle laisse la place à une programmation pensée pour la soirée. Entre deux sessions en direct, l’antenne enchaîne des morceaux courts, pour rendre l’antenne au Bidule dès qu’une nouvelle expérience commence. Les émissions habituelles du samedi soir reprendront dès la semaine suivante.",
+      "bodyHtmlForFeed": "Ici, pas de scène au sens habituel. Obsolete Lifeform, Gauffre, Mac Hertz, Knobber et Sircumflex seront tous installés en même temps, machines branchées, au sein d’un même dispositif. Chacun jouera à son tour, mais sans ordre de passage défini à l’avance : quand un artiste a terminé, celui qui en a envie prend la place. La soirée se construit ainsi au fil des envies.<br /><br />Le Chat Noir assure la retransmission en direct et l’animation de la soirée, pour vous présenter les artistes et leurs machines au fil des expériences.<br /><br />Le Bidule, 19 rue Henri Kolb, 59000 Lille. Accueil dès 19 h 30, premières observations à 20 h, fin de la transmission vers 22 h. Participation à prix libre.<br /><br />Vous ne pouvez pas venir ? Branchez-vous sur Le Chat Noir : la soirée sera diffusée en direct. Pour l’occasion, la grille habituelle laisse la place à une programmation pensée pour la soirée. Entre deux sessions en direct, l’antenne enchaîne des morceaux courts, pour rendre l’antenne au Bidule dès qu’une nouvelle expérience commence. Les émissions habituelles du samedi soir reprendront dès la semaine suivante.",
+      "url": "https://lechatnoirradio.fr/#actualites/miaou-session-01-samedi-le-laboratoire-ouvre-ses-portes",
+      "image": "assets/media/news/miaou-session-01.webp",
+      "imageAlt": "Affiche de la MIAOU SESSION #1, laboratoire public d’expérimentations électroniques, sur fond bleu flou : Gauffre, Mac Hertz, Obsolete Lifeform, Knobber et Sircumflex, le 5 décembre 2026 au Bidule Bar, 19 rue Henri Kolb, 59000 Lille."
+    },
     {
       "id": "miaou-session-01-rendez-vous-le-5-decembre-au-bidule",
       "slug": "miaou-session-01-rendez-vous-le-5-decembre-au-bidule",
