@@ -68,7 +68,7 @@ export function renderTodaySlots(currentShow, resolver, episodes) {
       html += `
         <li class="slot-sep">
           <span class="slot-time"></span>
-          <p class="kicker">demain — ${escapeHtml(nextDay.name.toLowerCase())}</p>
+          <p class="kicker">demain · ${escapeHtml(nextDay.name.toLowerCase())}</p>
         </li>
       `;
       html += nextSlots.map((slot) => renderSlotItem(slot, false, episodes, nextDay.id)).join("");
@@ -103,7 +103,7 @@ export function renderRecentTracks(rows) {
 export function formatTrackMain(artist, title) {
   const safeArtist = escapeHtml(artist || "");
   const safeTitle = escapeHtml(title || "");
-  if (safeArtist && safeTitle) return `<strong class="track-artist">${safeArtist}</strong> — ${safeTitle}`;
+  if (safeArtist && safeTitle) return `<strong class="track-artist">${safeArtist}</strong> · ${safeTitle}`;
   if (safeArtist) return `<strong class="track-artist">${safeArtist}</strong>`;
   return safeTitle || "Titre inconnu";
 }

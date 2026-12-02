@@ -51,8 +51,8 @@ function renderRows() {
   setTextIfChanged(
     refs.label,
     state.minutes == null
-      ? `Diffusions — ${dayLabel}`
-      : `Autour de ${String(Math.floor(state.minutes / 60)).padStart(2, "0")}:${String(state.minutes % 60).padStart(2, "0")} — ${dayLabel}`
+      ? `Diffusions · ${dayLabel}`
+      : `Autour de ${String(Math.floor(state.minutes / 60)).padStart(2, "0")}:${String(state.minutes % 60).padStart(2, "0")} · ${dayLabel}`
   );
 
   if (!rows.length) {
@@ -83,7 +83,7 @@ async function loadArchives() {
 
   const result = await fetchHistoryCsv();
   if (result.status !== STATUS.OK) {
-    setStatus("historique momentanément inaccessible — réessayez", { error: true });
+    setStatus("historique momentanément inaccessible, réessayez", { error: true });
     state.loading = false;
     refs.reloadButton.disabled = false;
     return;

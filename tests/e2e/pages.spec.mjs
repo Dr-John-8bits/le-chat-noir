@@ -9,7 +9,7 @@ test("direct.html : show, titre et audience", async ({ page }) => {
   await page.goto("/direct.html");
 
   await expect(page.locator("#directShow")).toHaveText("La table du chat");
-  await expect(page.locator("#directTrack")).toHaveText("Artiste Test — Titre Test");
+  await expect(page.locator("#directTrack")).toHaveText("Artiste Test · Titre Test");
   await expect(page.locator("#directListeners")).toContainText("3 auditeur·ices · pic 5");
   expect(errors).toEqual([]);
 });

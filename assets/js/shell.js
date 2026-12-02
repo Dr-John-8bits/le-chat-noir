@@ -177,7 +177,7 @@ function buildTickerLabel(track) {
   if (!track || (!track.artist && !track.title)) return "métadonnées momentanément indisponibles";
   const parts = [track.artist, track.title].filter(Boolean);
   const tail = [track.album, track.year].filter(Boolean).join(" · ");
-  return tail ? `${parts.join(" — ")}  ·  ${tail}` : parts.join(" — ");
+  return tail ? `${parts.join(" · ")}  ·  ${tail}` : parts.join(" · ");
 }
 
 function refreshTicker() {

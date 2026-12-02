@@ -7,7 +7,7 @@ test("le bandeau live s'alimente et le player est utilisable", async ({ page }) 
   await page.goto("/");
 
   await expect(page.locator("#currentShowText")).toHaveText("La table du chat");
-  await expect(page.locator("#tickerText")).toContainText("Artiste Test — Titre Test");
+  await expect(page.locator("#tickerText")).toContainText("Artiste Test · Titre Test");
   await expect(page.locator("#onAirPillText")).toHaveText("à l'antenne");
   await expect(page.locator("#playButton")).toBeVisible();
   await expect(page.locator("#playButton")).toBeEnabled();

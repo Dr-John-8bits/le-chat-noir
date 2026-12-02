@@ -12,7 +12,7 @@ const APPLE_GLYPH = `<svg class="plat-glyph" viewBox="0 0 24 24" aria-hidden="tr
 
 const PENGUIN_GLYPH = `<svg class="plat-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 1.6c-2.2 0-3.7 1.7-3.7 4.1 0 1 .2 1.7.2 2.4-.7.6-1.6 1.7-2.4 3.5-.5 1.2-.9 1.9-1.5 2.3-.6.4-.6 1 .1 1.3.4.2 1 .1 1.5-.2-.3.9-.5 1.9-.5 2.8 0 1.5.6 2.4 1.3 3 .5.4 1.1.6 1.7.6h6.6c.6 0 1.2-.2 1.7-.6.7-.6 1.3-1.5 1.3-3 0-.9-.2-1.9-.5-2.8.5.3 1.1.4 1.5.2.7-.3.7-.9.1-1.3-.6-.4-1-1.1-1.5-2.3-.8-1.8-1.7-2.9-2.4-3.5 0-.7.2-1.4.2-2.4 0-2.4-1.5-4.1-3.5-4.1z"></path><circle cx="10" cy="6.4" r="0.9" fill="#15110b"></circle><circle cx="14" cy="6.4" r="0.9" fill="#15110b"></circle><path d="M11 8.1l1-1 1 1-1 1z" fill="#e8a23a"></path><path d="M9.3 21.4l-1.4 1.6M14.7 21.4l1.4 1.6" stroke="#e8a23a" stroke-width="1.4" stroke-linecap="round"></path></svg>`;
 
-const MACOS_SPECS = ["macOS 14 (Sonoma) ou plus récent", "Mac Apple Silicon — puce M1, M2, M3…"];
+const MACOS_SPECS = ["macOS 14 (Sonoma) ou plus récent", "Mac Apple Silicon, puce M1, M2, M3…"];
 
 const LINUX_SPECS = [
   "Ubuntu 24.04 LTS et ultérieures · bureau GNOME",
@@ -32,7 +32,7 @@ function specList(items) {
 export function renderApp() {
   return `
     <h2 class="page-title">L'app Le Chat Noir</h2>
-    <p class="page-lead">Le direct, la grille, les voix et les actus — dans une app native, posée sur ton bureau. L'écoute lente, sans onglet à garder ouvert.</p>
+    <p class="page-lead">Le direct, la grille, les voix et les actus, dans une app native, posée sur ton bureau. L'écoute lente, sans onglet à garder ouvert.</p>
 
     <div class="platform-grid">
 
@@ -62,7 +62,7 @@ export function renderApp() {
         ${specList(LINUX_SPECS)}
         <div class="formats">
           <p class="kicker" style="margin:0 0 8px;">// distribution prévue</p>
-          ${LINUX_FORMATS.map(([n, d]) => `<p class="format-row"><strong>${escapeHtml(n)}</strong> — ${escapeHtml(d)}</p>`).join("")}
+          ${LINUX_FORMATS.map(([n, d]) => `<p class="format-row"><strong>${escapeHtml(n)}</strong> : ${escapeHtml(d)}</p>`).join("")}
         </div>
         <p class="status-line" style="margin:14px 0 0;">identifiant : <span class="mono">fr.lechatnoirradio.Player</span></p>
       </article>

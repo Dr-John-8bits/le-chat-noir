@@ -28,7 +28,7 @@ test("les derniers passages viennent du CSV avec heures de Paris", async ({ page
   await mockRadio(page);
   await page.goto("/");
   const firstRow = page.locator("#homeRecentList li").first();
-  await expect(firstRow).toContainText("la souterraine — élématique");
+  await expect(firstRow).toContainText("la souterraine · élématique");
   await expect(firstRow.locator(".track-time")).toHaveText("13:03");
 });
 
