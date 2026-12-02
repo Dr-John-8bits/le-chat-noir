@@ -233,7 +233,7 @@ export function renderRss(items) {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
     "  <channel>",
-    "    <title>Le Chat Noir — Actualités</title>",
+    "    <title>Le Chat Noir · Actualités</title>",
     `    <link>${escapeHtml(NEWS_SECTION_URL)}</link>`,
     "    <description>Actualités éditoriales de la radio Le Chat Noir.</description>",
     "    <language>fr-fr</language>",

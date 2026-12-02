@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Le Chat Noir — Actualités</title>
+    <title>Le Chat Noir · Actualités</title>
     <link>https://lechatnoirradio.fr/#actualites</link>
     <description>Actualités éditoriales de la radio Le Chat Noir.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:52:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:55:10 GMT</lastBuildDate>
     <atom:link href="https://lechatnoirradio.fr/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Un an d’antenne, et un mois de novembre bien rempli</title>
@@ -85,25 +85,25 @@
       <description><![CDATA[🌜️ Nouvelle mise à jour au Chat Noir. Cette nuit, l’antenne change légèrement de voix.<br /><br />Les jingles et les réclames habituels quittent la programmation nocturne. À leur place, de nouveaux jingles de nuit, plus doux, plus discrets, viendront ponctuer les longues heures de diffusion.<br /><br />Ici Le Chat Noir.<br /><br />La nuit commence.<br /><br />Bonne écoute, et bonne nuit. 🐈‍⬛]]></description>
     </item>
     <item>
-      <title>MIAOU SESSION #01 — le laboratoire sort du studio</title>
+      <title>MIAOU SESSION #01 : le laboratoire sort du studio</title>
       <link>https://lechatnoirradio.fr/#actualites/miaou-session-01-le-laboratoire-sort-du-studio</link>
       <guid isPermaLink="true">https://lechatnoirradio.fr/#actualites/miaou-session-01-le-laboratoire-sort-du-studio</guid>
       <pubDate>Sun, 28 Jun 2026 12:01:00 GMT</pubDate>
-      <description><![CDATA[Le 5 décembre, Le Chat Noir quitte exceptionnellement son studio pour installer son antenne au Bidule, à Lille : une soirée d&#39;expériences électroniques à vivre sur place, et à suivre en direct sur les ondes du Chat Noir pour qui ne pourra pas s&#39;y rendre.<br /><br />MIAOU SESSION #01 est un laboratoire public de musiques électroniques. Ce n&#39;est pas un concert : les œuvres ne sont pas figées, les protocoles restent ouverts, et l&#39;erreur y est traitée comme une donnée de l&#39;expérience plutôt que comme un incident. Le temps d&#39;une soirée, les machines dialoguent, les musiciens tentent — sous vos yeux — des manipulations dont nul ne saurait garantir l&#39;issue. On branche d&#39;abord, on comprend ensuite.<br /><br />Tout sera retransmis en direct sur les ondes du Chat Noir : le laboratoire s&#39;écoute sur place comme à distance. Le Bidule — bar de concerts, de jams et de scènes ouvertes, au 19 rue Henri Kolb à Lille — recevra les machines et le public ; la radio en transmettra le signal pour les oreilles lointaines.<br /><br />Rendez-vous le samedi 5 décembre 2026. Accueil dès 19 h 30, premières observations à 20 h, fin de la transmission vers 22 h. Participation à prix libre. La programmation des artistes invités sera dévoilée prochainement.]]></description>
+      <description><![CDATA[Le 5 décembre, Le Chat Noir quitte exceptionnellement son studio pour installer son antenne au Bidule, à Lille : une soirée d&#39;expériences électroniques à vivre sur place, et à suivre en direct sur les ondes du Chat Noir pour qui ne pourra pas s&#39;y rendre.<br /><br />MIAOU SESSION #01 est un laboratoire public de musiques électroniques. Ce n&#39;est pas un concert : les œuvres ne sont pas figées, les protocoles restent ouverts, et l&#39;erreur y est traitée comme une donnée de l&#39;expérience plutôt que comme un incident. Le temps d&#39;une soirée, les machines dialoguent, les musiciens tentent, sous vos yeux, des manipulations dont nul ne saurait garantir l&#39;issue. On branche d&#39;abord, on comprend ensuite.<br /><br />Tout sera retransmis en direct sur les ondes du Chat Noir : le laboratoire s&#39;écoute sur place comme à distance. Le Bidule, bar de concerts, de jams et de scènes ouvertes, au 19 rue Henri Kolb à Lille, recevra les machines et le public ; la radio en transmettra le signal pour les oreilles lointaines.<br /><br />Rendez-vous le samedi 5 décembre 2026. Accueil dès 19 h 30, premières observations à 20 h, fin de la transmission vers 22 h. Participation à prix libre. La programmation des artistes invités sera dévoilée prochainement.]]></description>
     </item>
     <item>
       <title>Le Chat Noir s&#39;installe sur ton bureau</title>
       <link>https://lechatnoirradio.fr/#actualites/l-app-s-installe-sur-ton-bureau</link>
       <guid isPermaLink="true">https://lechatnoirradio.fr/#actualites/l-app-s-installe-sur-ton-bureau</guid>
       <pubDate>Sat, 20 Jun 2026 12:01:00 GMT</pubDate>
-      <description><![CDATA[Le Chat Noir a désormais une app. Une vraie, native : le direct, la grille, les voix et les actualités, posés directement sur ton bureau — sans onglet à garder ouvert.<br /><br />Elle est disponible dès maintenant sur macOS (Mac Apple Silicon, macOS 14 Sonoma ou plus récent). C&#39;est une app indépendante et non signée par Apple : au premier lancement, un clic droit → Ouvrir suffit à la lancer. Tout est détaillé dans la rubrique « l&#39;app ».<br /><br />Et ce n&#39;est qu&#39;un début : une version Linux est en chantier — pour Ubuntu et Linux Mint, en AppImage. C&#39;est un chantier qui avance selon le temps disponible, sans date annoncée. En attendant, l&#39;app Mac est là, et la radio continue d&#39;émettre — ici, comme sur ton bureau.]]></description>
+      <description><![CDATA[Le Chat Noir a désormais une app. Une vraie, native : le direct, la grille, les voix et les actualités, posés directement sur ton bureau, sans onglet à garder ouvert.<br /><br />Elle est disponible dès maintenant sur macOS (Mac Apple Silicon, macOS 14 Sonoma ou plus récent). C&#39;est une app indépendante et non signée par Apple : au premier lancement, un clic droit → Ouvrir suffit à la lancer. Tout est détaillé dans la rubrique « l&#39;app ».<br /><br />Et ce n&#39;est qu&#39;un début : une version Linux est en chantier, pour Ubuntu et Linux Mint, en AppImage. C&#39;est un chantier qui avance selon le temps disponible, sans date annoncée. En attendant, l&#39;app Mac est là, et la radio continue d&#39;émettre, ici comme sur ton bureau.]]></description>
     </item>
     <item>
       <title>Le Chat Noir fait peau neuve</title>
       <link>https://lechatnoirradio.fr/#actualites/le-chat-noir-fait-peau-neuve</link>
       <guid isPermaLink="true">https://lechatnoirradio.fr/#actualites/le-chat-noir-fait-peau-neuve</guid>
       <pubDate>Wed, 17 Jun 2026 12:01:00 GMT</pubDate>
-      <description><![CDATA[C&#39;est la saison des mues : le chat perd son ancienne fourrure, et la station en profite pour changer de peau. Le Chat Noir se dote d&#39;un nouveau site.<br /><br />La mue ne s&#39;arrête pas à la surface. Le direct passe au premier plan, l&#39;historique des diffusions devient plus facilement consultable, la grille se lit d&#39;un coup d&#39;œil, et tout l&#39;ensemble s&#39;allège pour une écoute plus rapide, sur mobile comme ailleurs. Rien ne change à l&#39;antenne : seulement la manière de s&#39;y rendre.<br /><br />La nouvelle peau est plus nocturne, tirée de l&#39;image même de la station — un halo dans la nuit, la chaleur des ombres. Le reste ne bouge pas : une radio artisanale, autogérée, qui diffuse des musiques libres et préfère, toujours, l&#39;écoute lente. Bienvenue dans la nouvelle nuit du Chat Noir.]]></description>
+      <description><![CDATA[C&#39;est la saison des mues : le chat perd son ancienne fourrure, et la station en profite pour changer de peau. Le Chat Noir se dote d&#39;un nouveau site.<br /><br />La mue ne s&#39;arrête pas à la surface. Le direct passe au premier plan, l&#39;historique des diffusions devient plus facilement consultable, la grille se lit d&#39;un coup d&#39;œil, et tout l&#39;ensemble s&#39;allège pour une écoute plus rapide, sur mobile comme ailleurs. Rien ne change à l&#39;antenne : seulement la manière de s&#39;y rendre.<br /><br />La nouvelle peau est plus nocturne, tirée de l&#39;image même de la station : un halo dans la nuit, la chaleur des ombres. Le reste ne bouge pas : une radio artisanale, autogérée, qui diffuse des musiques libres et préfère, toujours, l&#39;écoute lente. Bienvenue dans la nouvelle nuit du Chat Noir.]]></description>
     </item>
     <item>
       <title>Deux nouveaux labos expé rejoignent les Voix</title>
@@ -183,11 +183,11 @@
       <description><![CDATA[Des pirates intègrent la grille des programmes !<br /><br />Magnétophone cassette, téléphone, enregistreur numérique : tous les moyens sont bons pour capter les concerts, sauver les archives live, ramener la scène à la maison et faire circuler les bootlegs. Home Taping is Killing Music trouve désormais son rendez-vous du mardi soir dans la grille du Chat Noir.]]></description>
     </item>
     <item>
-      <title>My Favorite Dead Radio — Les ondes se croisent</title>
+      <title>My Favorite Dead Radio : les ondes se croisent</title>
       <link>https://lechatnoirradio.fr/#actualites/my-favorite-dead-radio-les-ondes-se-croisent</link>
       <guid isPermaLink="true">https://lechatnoirradio.fr/#actualites/my-favorite-dead-radio-les-ondes-se-croisent</guid>
       <pubDate>Fri, 03 Apr 2026 12:02:00 GMT</pubDate>
-      <description><![CDATA[Le Chat Noir est très heureux de s&#39;associer avec l&#39;équipe de <a href="https://www.rcv-lille.radio-website.com/emissions/vinyl-mix-indie-oldies-and-rarities-98">My Favourite Everything</a> (MFE) — Naki et Guillaume, sur RCV.<br /><br />A partir de maintenant, certains concerts diffusés en direct sur RCV dans le cadre de <a href="https://www.rcv-lille.radio-website.com/emissions/vinyl-mix-indie-oldies-and-rarities-98">My Favourite Everything</a> seront rediffusés en replay sur Le Chat Noir. Ces captations viendront apparaître de manière aléatoire le vendredi soir, au sein de l&#39;émission « My Favorite Dead Radio ». Un espace d&#39;écoute qui prolonge et entremêle les univers de Drive with a dead girl, de My Favourite Everything, et de toutes les musiques qui gravitent autour : lives bruts, matières fragiles, fragments électriques, et traces laissées par les concerts. Notre webradio est un lieu de circulation : les ondes passent, reviennent, se rejouent autrement.]]></description>
+      <description><![CDATA[Le Chat Noir est très heureux de s&#39;associer avec l&#39;équipe de <a href="https://www.rcv-lille.radio-website.com/emissions/vinyl-mix-indie-oldies-and-rarities-98">My Favourite Everything</a> (MFE), par Naki et Guillaume, sur RCV.<br /><br />A partir de maintenant, certains concerts diffusés en direct sur RCV dans le cadre de <a href="https://www.rcv-lille.radio-website.com/emissions/vinyl-mix-indie-oldies-and-rarities-98">My Favourite Everything</a> seront rediffusés en replay sur Le Chat Noir. Ces captations viendront apparaître de manière aléatoire le vendredi soir, au sein de l&#39;émission « My Favorite Dead Radio ». Un espace d&#39;écoute qui prolonge et entremêle les univers de Drive with a dead girl, de My Favourite Everything, et de toutes les musiques qui gravitent autour : lives bruts, matières fragiles, fragments électriques, et traces laissées par les concerts. Notre webradio est un lieu de circulation : les ondes passent, reviennent, se rejouent autrement.]]></description>
     </item>
     <item>
       <title>Le show courant rejoint le site</title>

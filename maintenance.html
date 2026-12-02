@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Maintenance — Le Chat Noir</title>
+    <title>Maintenance · Le Chat Noir</title>
     <meta name="description" content="Le site du Chat Noir est momentanément en maintenance. L'antenne continue et le flux reste écoutable." />
     <meta name="theme-color" content="#08122b" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#08122b" media="(prefers-color-scheme: dark)" />
@@ -26,7 +26,7 @@
         }
         if (trackResult.status === STATUS.OK) {
           const t = trackResult.data;
-          setTextIfChanged(document.getElementById("mTrack"), [t.artist, t.title].filter(Boolean).join(" — ") || "—");
+          setTextIfChanged(document.getElementById("mTrack"), [t.artist, t.title].filter(Boolean).join(" · ") || "—");
         }
         return showResult.status === STATUS.OK || trackResult.status === STATUS.OK;
       }
@@ -42,7 +42,7 @@
 
         <span class="onair-pill is-on">
           <span class="onair-pill__dot" aria-hidden="true"></span>
-          <span>site en maintenance — l'antenne continue</span>
+          <span>site en maintenance, l'antenne continue</span>
         </span>
 
         <p class="sky-page__lead">
@@ -58,7 +58,7 @@
           </audio>
         </section>
 
-        <p class="status-line">· le chat noir — retour imminent ·</p>
+        <p class="status-line">· le chat noir · retour imminent ·</p>
       </div>
     </main>
   </body>

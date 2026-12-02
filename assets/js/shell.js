@@ -222,7 +222,7 @@ function updateLiveUi() {
   let pillText;
   let pillOn = true;
   if (isLive) {
-    pillText = "direct — on air";
+    pillText = "direct · on air";
   } else if (playerState === "connecting") {
     pillText = "connexion…";
   } else if (playerState === "playing" || metadataFresh) {
@@ -380,12 +380,12 @@ function renderRoute() {
   }
 
   const titles = {
-    accueil: "Le Chat Noir — laboratoire radiophonique indépendant",
-    actualites: "Actualités — Le Chat Noir",
-    grille: "Grille des programmes — Le Chat Noir",
-    voix: "Voix et formats — Le Chat Noir",
-    apropos: "À propos — Le Chat Noir",
-    app: "L'app Le Chat Noir — Mac & Linux",
+    accueil: "Le Chat Noir, laboratoire radiophonique indépendant",
+    actualites: "Actualités · Le Chat Noir",
+    grille: "Grille des programmes · Le Chat Noir",
+    voix: "Voix et formats · Le Chat Noir",
+    apropos: "À propos · Le Chat Noir",
+    app: "L'app Le Chat Noir · Mac & Linux",
   };
   document.title = titles[state.route] || titles.accueil;
 

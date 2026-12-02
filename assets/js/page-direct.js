@@ -27,7 +27,7 @@ async function refreshMeta() {
     setTextIfChanged(refs.since, formatSinceLabel(show.since) || "—");
     refs.pill.classList.toggle("is-direct", Boolean(isLive));
     refs.pill.classList.toggle("is-on", !isLive);
-    setTextIfChanged(refs.pillText, isLive ? "direct — on air" : "à l'antenne");
+    setTextIfChanged(refs.pillText, isLive ? "direct · on air" : "à l'antenne");
   }
 
   if (trackResult.status === STATUS.OK && (trackResult.data.title || trackResult.data.artist)) {
