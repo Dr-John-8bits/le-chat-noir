@@ -4,7 +4,7 @@ publishedOn: "2026-12-02"
 order: "1"
 ---
 
-Le Chat Noir a fêté sa première année le 14 novembre. Et rien que pour ce mois de novembre, la radio a accueilli 183 nouveaux morceaux répartis sur 23 albums, soit environ 37 heures de musique, ainsi que 88 nouveaux épisodes d’émissions.
+Le Chat Noir a fêté sa première année en novembre. Et rien que pour ce mois-ci, la radio a accueilli 183 nouveaux morceaux répartis sur 23 albums, soit environ 37 heures de musique, ainsi que 88 nouveaux épisodes d’émissions.
 
 La grande arrivée du mois, c’est le samedi soir à 21h ! 69 podcasts et près de 95 heures de fiction, chaque samedi à 21h depuis le 21 novembre.
 
