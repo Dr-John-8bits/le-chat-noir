@@ -13,6 +13,7 @@ import { renderSchedule } from "./renderers/render-schedule.js";
 import { renderVoices } from "./renderers/render-voices.js";
 import { renderAbout } from "./renderers/render-about.js";
 import { renderApp, loadAppVersion } from "./renderers/render-app.js";
+import { renderMiaou, stepCarousel, updateCarouselCount } from "./renderers/render-miaou.js";
 
 // Le module actualités (et ses données générées, ~50 Ko) ne se charge
 // qu'à l'ouverture de la rubrique — jamais sur la home.
@@ -29,7 +30,7 @@ function loadNewsModule() {
   return newsModulePromise;
 }
 
-const ROUTES = ["accueil", "actualites", "grille", "voix", "apropos", "app"];
+const ROUTES = ["accueil", "actualites", "grille", "voix", "miaou", "apropos", "app"];
 
 const ICONS = {
   play: '<path d="M8 5.5c0-.86.93-1.41 1.68-.98l8.98 5.18a1.14 1.14 0 0 1 0 1.98l-8.98 5.18A1.13 1.13 0 0 1 8 15.88z"></path>',
@@ -384,6 +385,7 @@ function renderRoute() {
     actualites: "Actualités · Le Chat Noir",
     grille: "Grille des programmes · Le Chat Noir",
     voix: "Voix et formats · Le Chat Noir",
+    miaou: "Miaou Sessions · Le Chat Noir",
     apropos: "À propos · Le Chat Noir",
     app: "L'app Le Chat Noir · Mac & Linux",
   };
@@ -399,6 +401,9 @@ function renderRoute() {
       break;
     case "voix":
       refs.pageView.innerHTML = renderVoices();
+      break;
+    case "miaou":
+      refs.pageView.innerHTML = renderMiaou();
       break;
     case "apropos":
       refs.pageView.innerHTML = renderAbout();
@@ -416,6 +421,12 @@ function renderRoute() {
 }
 
 refs.pageView.addEventListener("click", (event) => {
+  const carouselButton = event.target.closest("[data-carousel-step]");
+  if (carouselButton) {
+    stepCarousel(carouselButton);
+    return;
+  }
+
   const dayButton = event.target.closest("[data-day]");
   if (dayButton) {
     state.selectedScheduleDay = dayButton.dataset.day;
@@ -485,6 +496,27 @@ refs.pageView.addEventListener("keydown", (event) => {
   nextTab.focus();
   if (nextTab !== tab) nextTab.click();
 });
+
+// Le défilement ne remonte pas dans le DOM : on l'écoute en capture.
+refs.pageView.addEventListener(
+  "scroll",
+  (event) => {
+    if (event.target instanceof Element && event.target.matches("[data-carousel-track]")) updateCarouselCount(event.target);
+  },
+  true
+);
+
+// Un geste manuel (doigt, molette, clavier) reprend la main sur la photo visée par les flèches.
+for (const type of ["pointerdown", "wheel", "keydown"]) {
+  refs.pageView.addEventListener(
+    type,
+    (event) => {
+      const track = event.target instanceof Element ? event.target.closest("[data-carousel-track]") : null;
+      if (track) delete track.dataset.target;
+    },
+    { capture: true, passive: true }
+  );
+}
 
 window.addEventListener("resize", refreshTicker);
 initScrollTop();

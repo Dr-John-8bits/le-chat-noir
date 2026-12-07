@@ -36,7 +36,7 @@ test("la navigation entre rubriques ne recrée jamais l'élément audio", async 
     window.__audioRef = document.querySelector("audio");
   });
 
-  for (const route of ["grille", "actualites", "voix", "apropos", "accueil"]) {
+  for (const route of ["grille", "actualites", "voix", "miaou", "apropos", "accueil"]) {
     await page.click(`.main-nav a[data-route="${route}"]`);
     await expect(page.locator(`.main-nav a[data-route="${route}"]`)).toHaveClass(/is-active/);
   }
