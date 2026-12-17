@@ -1,6 +1,23 @@
 // Généré depuis content/news par scripts/build-news.mjs — ne pas éditer à la main.
 export const NEWS_ITEMS = [
   {
+    "id": "la-vie-des-microbes-hiberne-jusqu-au-7-janvier",
+    "slug": "la-vie-des-microbes-hiberne-jusqu-au-7-janvier",
+    "title": "La Vie Des Microbes hiberne jusqu’au 7 janvier",
+    "publishedOn": "2026-12-17",
+    "publishedAt": "2026-12-17T12:01:00.000Z",
+    "order": 1,
+    "sortKey": "2026-12-17-001",
+    "dateLabel": "17 décembre 2026",
+    "lead": "Stéph range sa loupe pour l’hiver : La Vie Des Microbes fait une pause et revient sur Le Chat Noir le jeudi 7 janvier.",
+    "leadHtml": "Stéph range sa loupe pour l’hiver : <a href=\"https://microb.fr/\" target=\"_blank\" rel=\"noopener noreferrer\">La Vie Des Microbes</a> fait une pause et revient sur Le Chat Noir le jeudi 7 janvier.",
+    "leadHtmlForFeed": "Stéph range sa loupe pour l’hiver : <a href=\"https://microb.fr/\">La Vie Des Microbes</a> fait une pause et revient sur Le Chat Noir le jeudi 7 janvier.",
+    "body": "Les jeudis 24 et 31 décembre, pas d’agenda après le café du Migou : la matinée continue avec Traversées. Et comme un agenda n’aime pas être réchauffé, il n’y aura pas de rediffusion : les sorties des semaines passées restent derrière nous.\n\nRendez-vous le jeudi 7 janvier, juste après Le Migou, pour l’agenda underground et alternatif de la rentrée sur Lille, sa région et tout autour. Bonne fin d’année ! 🐈‍⬛",
+    "bodyHtml": "Les jeudis 24 et 31 décembre, pas d’agenda après le café du Migou : la matinée continue avec Traversées. Et comme un agenda n’aime pas être réchauffé, il n’y aura pas de rediffusion : les sorties des semaines passées restent derrière nous.<br /><br />Rendez-vous le jeudi 7 janvier, juste après Le Migou, pour l’agenda underground et alternatif de la rentrée sur Lille, sa région et tout autour. Bonne fin d’année ! 🐈‍⬛",
+    "bodyHtmlForFeed": "Les jeudis 24 et 31 décembre, pas d’agenda après le café du Migou : la matinée continue avec Traversées. Et comme un agenda n’aime pas être réchauffé, il n’y aura pas de rediffusion : les sorties des semaines passées restent derrière nous.<br /><br />Rendez-vous le jeudi 7 janvier, juste après Le Migou, pour l’agenda underground et alternatif de la rentrée sur Lille, sa région et tout autour. Bonne fin d’année ! 🐈‍⬛",
+    "url": "https://lechatnoirradio.fr/#actualites/la-vie-des-microbes-hiberne-jusqu-au-7-janvier"
+  },
+  {
     "id": "la-mer-monte",
     "slug": "la-mer-monte",
     "title": "La mer monte !",
