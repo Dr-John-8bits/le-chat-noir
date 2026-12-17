@@ -23,7 +23,7 @@ const SESSIONS = [
       {
         name: "Obsolete Lifeform",
         style: "human-generated electro",
-        text: "Musique de robot, faite par un humain ! Pour la Miaou Session, Obsolete Lifeform a improvisé sur le thème des expérimentations radiophoniques et des stations pirates.",
+        text: "Les dix premières minutes de la soirée manquent à l’enregistrement : la présentation de la Miaou Session et le début du set d’Obsolete Lifeform n’ont pas été captés. La rediffusion démarre donc en cours de route.",
         links: [["obsolete-lifeform.fr", "https://www.obsolete-lifeform.fr/"]],
       },
       {
